@@ -120,6 +120,11 @@ The following graph shows how the main bulk of the program (block preprocessing 
 
 We have noticed that, as input size grows, tiff preprocessing remains constant, which gives all the concernedness of time execution to the block preprocessing part. Note also that paralelizing has a huge impact to final executing time, decreasing it from 20 minutes to 3 minutes by using 9 CPUs for an input data consisting of 9 blocks with 10 points/m^2 density.
 
+## Acknowledgments
+
+This work is part of the project **CPP2021-008762** and has been financed by **MCIN/AEI/10.13039/501100011033** and by the **European Union NextGenerationEU/PRTR**.
+[![MCIN · UE NextGenerationEU · PRTR · AEI](https://www.aei.gob.es/sites/default/files/inline-images/Azul_miciu-financiadoUEnextgeneration-prtr-aei.png)](https://www.ciencia.gob.es/)
+
 ### Members of the team:
 
 - Alejandro Donaire: aledonairesa@gmail.com | https://www.linkedin.com/in/alejandro-donaire
